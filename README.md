@@ -3,8 +3,8 @@
 A multi-machine Security Operations Center (SOC) homelab built to practice endpoint telemetry, threat detection, and Tier 1 incident investigation across Linux and Windows.
 
 ## Lab Architecture
-SIEM Server & Attacker Node:** Linux Mint (32GB RAM) hosting Wazuh Manager, Indexer, and Dashboard via Docker Compose.
-Monitored Endpoint:** Windows Desktop (16GB RAM) running the Wazuh Agent and **Microsoft Sysmon** (configured with SwiftOnSecurity's `sysmonconfig-export.xml`).
+**SIEM Server & Attacker Node:** Linux Mint (32GB RAM) hosting Wazuh Manager, Indexer, and Dashboard via Docker Compose.
+**Monitored Endpoint:** Windows Desktop (16GB RAM) running the Wazuh Agent and **Microsoft Sysmon** (configured with SwiftOnSecurity's `sysmonconfig-export.xml`).
 * **Network:** Cross-OS log ingestion over local TCP (`1514`/`1515`) with custom `ufw` and Windows Defender Firewall configurations.
 
 ---
